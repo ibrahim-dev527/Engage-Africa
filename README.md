@@ -15,3 +15,4 @@ Phone, email, WhatsApp number, address, social links, logo approval, founder/lea
 ## Not yet built
 Replace YOUR-DOMAIN in sitemap.xml and robots.txt. Still missing: CV upload, structured data. Images: assets/images (Unsplash).
 Forms now open WhatsApp (233554196068) with the details pre-filled. Supabase is optional and unused. Update the number/email in the CONFIG block of each page (search "CONFIG").
+PWA files (manifest, service worker, offline page) are parked in pwa-later/ and are not linked. Home loader plays once per browser session.
